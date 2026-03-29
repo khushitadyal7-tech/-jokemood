@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoodJokes - Your Daily Smile</title>
+    <meta name="description" content="A beautiful and interactive jokes app that delivers the perfect joke for your current mood. From romantic to lame, we've got you covered!">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="glow-bg"></div>
+    
+    <header>
+        <div class="logo">Mood<span>Jokes</span></div>
+        <p class="tagline">The perfect laugh for every vibe ✨</p>
+    </header>
+
+    <main id="app">
+        <section class="mood-selector">
+            <h2>How are you feeling right now?</h2>
+            <div class="mood-buttons">
+                <button class="mood-btn" data-mood="lame" title="Lame Jokes">
+                    <span class="emoji">🤪</span>
+                    <span class="label">Silly</span>
+                </button>
+                <button class="mood-btn" data-mood="romantic" title="Romantic Jokes">
+                    <span class="emoji">💖</span>
+                    <span class="label">Romantic</span>
+                </button>
+                <button class="mood-btn" data-mood="programming" title="Programming Jokes">
+                    <span class="emoji">💻</span>
+                    <span class="label">Techie</span>
+                </button>
+                <button class="mood-btn" data-mood="dad" title="Dad Jokes">
+                    <span class="emoji">👨‍🦳</span>
+                    <span class="label">Dad</span>
+                </button>
+                <button class="mood-btn" data-mood="punny" title="Puns">
+                    <span class="emoji">🍎</span>
+                    <span class="label">Punny</span>
+                </button>
+                <button class="mood-btn" data-mood="random" title="Surprise Me!">
+                    <span class="emoji">🎲</span>
+                    <span class="label">Surprise</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="joke-container" id="joke-container">
+            <div class="joke-card glassmorphism" id="joke-card">
+                <div class="joke-body" id="joke-text">
+                    Select a mood and get ready to laugh!
+                </div>
+                <!-- <div class="joke-sender"> - Joke Author or Category</div> -->
+                <div class="actions">
+                    <button id="next-joke" class="action-btn next" disabled>Next Joke ➔</button>
+                    <button id="copy-joke" class="action-btn secondary" disabled>
+                       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                    </button>
+                    <button id="like-joke" class="action-btn secondary" disabled>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 MoodJokes - Spread Happiness</p>
+    </footer>
+
+    <script src="jokes_data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
